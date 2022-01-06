@@ -21,9 +21,10 @@ _This plugin replace the [CalcArea](https://plugins.qgis.org/plugins/CalcArea)(d
   * Must have a polygon layer editable.
   * When the tool is active, show area and length, at cursor position. 
     * Creating a new vertex, show the news values when move cursor.  
-    * Finished the change of polygon, show the end values.
+![Label](https://raw.githubusercontent.com/lmotta/calcarea2/master/resources_wiki/label_new.gif "Label")  
+    * Finished the change of polygon, show the end values.  
+![Label reshape](https://raw.githubusercontent.com/lmotta/calcarea2/master/resources_wiki/label_reshape.gif "Label")  
 
-![Label](https://raw.githubusercontent.com/lmotta/calcarea2/master/resources_wiki/label.png "Label")
 
 ## Donation is well come.  
 International (only PayPal)
