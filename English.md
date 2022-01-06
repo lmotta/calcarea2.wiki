@@ -18,9 +18,9 @@ The user active the tool for show area and length of polygon when edit.
 * **Using the tool:**    
   * Must have a polygon layer editable.
   * When the tool is active, show area and length, at cursor position. ![Label](https://raw.githubusercontent.com/lmotta/calcarea2/master/resources_wiki/label.png "Label")
-  ** Creating a new vertex, show the news values when move cursor.  
-Finished the change of polygon, show the end values.
-.  
+    * Creating a new vertex, show the news values when move cursor.  
+    * Finished the change of polygon, show the end values.
+  
   ![Tool one click](https://raw.githubusercontent.com/lmotta/calcarea2/master/resources_wiki/tool_one_click.gif "Tool one click")
   * New regions can be do clicking in the others places of the image.
   * Can change the threshold while creating the region, clicking and dragging with mouse. Right or up, the threshold increases, otherwise, the threshold decreases.  
