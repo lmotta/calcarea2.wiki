@@ -5,6 +5,8 @@
 
 The user active the tool for show area and length of polygon when edit.  
 
+_This plugin replace the [CalcArea](https://plugins.qgis.org/plugins/CalcArea)(deprecated)._
+
 ## Steps:
 
 * **Select a polygon layer for actived the tool:**  
